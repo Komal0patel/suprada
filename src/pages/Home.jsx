@@ -2910,7 +2910,7 @@ export default function Home({ onNavigate }) {
             <div className="leadership-row-1" style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '1.2rem', width: '100%' }}>
               {[
                 { 
-                  name: 'Late Renuka Nagaraju', 
+                  name: 'Late Smt. Renuka Nagaraju', 
                   role: 'Founder Inspiration', 
                   creds: 'Suprada Wellness', 
                   img: '/assets/Founders/nagaraju_lady.jpg', 
@@ -2918,7 +2918,7 @@ export default function Home({ onNavigate }) {
                   transform: 'scale(1.12)',
                   badge: 'Foundational Inspiration',
                   quote: 'Inspiring Suprada’s core vision of compassionate holistic living and sacred healing.',
-                  story: 'Late Renuka Nagaraju is the foundational guiding inspiration behind Suprada Wellness and Suvarnamukhi Samskrithi Dhama. Her life embodied compassionate living, sacred healing, and selfless service.\n\nWe carry forward her legacy by combining Naturopathy, Yogic Science, and Ayurveda with a caregiver’s heart, ensuring there is seamless connection between the experts healing you in your journey.',
+                  story: 'Late Smt. Renuka Nagaraju is the foundational guiding inspiration behind Suprada Wellness and Suvarnamukhi Samskrithi Dhama. Her life embodied compassionate living, sacred healing, and selfless service.\n\nWe carry forward her legacy by combining Naturopathy, Yogic Science, and Ayurveda with a caregiver’s heart, ensuring there is seamless connection between the experts healing you in your journey.',
                   highlights: ['Foundational Inspiration', 'Suvarnamukhi Samskrithi Dhama Legacy', 'Sacred Healing Philosophy', 'Compassionate Caregiver Ethos']
                 },
                 { 
